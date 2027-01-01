@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- En fugl uden ben. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#1B5E3A" android:pathData="M36,58L22,46L27,66Z" />
+    <path android:fillColor="#1B5E3A" android:pathData="M30,62a22,15 0 1,0 44,0a22,15 0 1,0 -44,0" />
+    <path android:fillColor="#1B5E3A" android:pathData="M57,47a11,11 0 1,0 22,0a11,11 0 1,0 -22,0" />
+    <path android:fillColor="#C2410C" android:pathData="M78,43L88,48L78,52Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M69,45a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0" />
+    <path android:fillColor="#8DBB9B" android:pathData="M38,58q13,-7 24,4q-12,12 -24,-4Z" />
+</vector>

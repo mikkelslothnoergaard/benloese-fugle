@@ -1,0 +1,12 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+signering/
+
+# Nøgler og færdige programmer: må ikke lægges op
+*.p12
+*.jks
+*.keystore
+signering.properties
+*.apk
